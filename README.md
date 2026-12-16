@@ -1,143 +1,151 @@
 <!--
-  Si te gustó mi perfil, conectemos en LinkedIn.
-  Espero que este README te sirva de inspiración.
-  Saludos, Nahuel 🫡
+Si te gustó mi perfil, conectemos en LinkedIn.
+Espero que este README te sirva de inspiración.
+Saludos, Nahuel 🫡
 -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=F4F4F4&height=120&section=header" alt="header"/>
-
-<div align="center">
-
-<h1>
-  Hi, I'm Nahuel Nicolas Noir <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" alt="Waving hand" />
-</h1>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=600&size=24&duration=4500&pause=500&color=F4F4F4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React+%7C+Next.js+%7C+React+Native;Node.js+%7C+Express+%7C+Nest.js+%7C+PostgreSQL;Docker+%7C+Git+%7C+CI/CD" alt="Typing SVG" />
-</a>
-
-</div>
-
----
-
-<h2 align="center">About Me</h2>
-
-I'm a **Full Stack Developer** and **Software Development Technician** from Argentina, focused on building modern, scalable and maintainable web and mobile applications.
-
-I mainly work with **React, Next.js, React Native, Node.js, Express, NestJS, PostgreSQL, MySQL, MongoDB, Docker and Git**, developing full-stack projects with clean architecture, reusable components, REST APIs and database-driven features.
-
----
-
-<h2 align="center">Contact</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+  <img src="./assets/banner-light.png" alt="Nahuel Nicolás Noir — Full Stack Developer | AI Engineer. I build AI-powered products from idea to production." width="100%" />
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nahuelnicolasnoir/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://www.noirnahuel.com/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-0C4A6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  &nbsp;
-  <a href="mailto:nicolasnoir91@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://api.whatsapp.com/send/?phone=543794657335&text=Hello%2C+Nahuel%2C+I%27m+contacting+you+through+your+GitHub.&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
+  <a href="https://www.linkedin.com/in/nahuelnicolasnoir/"><img src="https://img.shields.io/badge/LinkedIn-3D3D3D?style=for-the-badge&logo=linkedin&logoColor=F5F4EF" alt="LinkedIn" /></a>
+  <a href="https://www.noirnahuel.com/en"><img src="https://img.shields.io/badge/Portfolio-3D3D3D?style=for-the-badge&logo=vercel&logoColor=F5F4EF" alt="Portfolio" /></a>
+  <a href="mailto:nicolasnoir91@gmail.com"><img src="https://img.shields.io/badge/Email-3D3D3D?style=for-the-badge&logo=gmail&logoColor=F5F4EF" alt="Email" /></a>
+  <a href="https://www.noirnahuel.com/Noir_Nahuel_Nicolas_EN.pdf"><img src="https://img.shields.io/badge/Resume_(EN)-FACC15?style=for-the-badge&logo=readthedocs&logoColor=111111&labelColor=FACC15&color=FACC15" alt="Resume EN" /></a>
+  <a href="https://www.noirnahuel.com/Noir_Nahuel_Nicolas_ES.pdf"><img src="https://img.shields.io/badge/CV_(ES)-FACC15?style=for-the-badge&logo=readthedocs&logoColor=111111&labelColor=FACC15&color=FACC15" alt="CV ES" /></a>
 </p>
 
----
+I build software that runs in production: **architecture, product, AI and deployment**, end to end. For the last **3+ years** I've been shipping web apps, SaaS platforms and AI agents for real businesses.
 
-<h2 align="center">Skills</h2>
+- **AI agents in production** with LangGraph, RAG and provider-agnostic LLMs: **300+ users**, answers in **under 3 seconds**.
+- **Architecture that scales**: hexagonal, multi-tenant and microservices on Next.js, NestJS and PostgreSQL.
+- **Reliability you can measure**: **99.9% uptime**, real-time alerting with Grafana and Sentry, **90%+ test coverage** on critical modules.
+- **My own agent harness**, [**bloant**](https://github.com/nanonoir/bloant), is how I ship faster without compromising quality.
 
-<div align="center">
+## Featured products
 
-<table align="center">
+<table>
   <tr>
-    <td width="50%" valign="top" align="center">
-
-<h3 align="center">Frontend</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,css,tailwind&perline=7" />
-</p>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<h3 align="center">Backend, Databases & ORMs</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb,prisma,sequelize&perline=8" />
-</p>
-
-</td>
+    <td width="52%" valign="middle">
+      <a href="https://agendoxa.onflowlabs.com"><img src="./assets/agendoxa.png" alt="Agendoxa — AI scheduling agent and CRM" width="100%" /></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/nanonoir/Agendoxa">Agendoxa</a></h3>
+      <p>Multi-tenant scheduling platform where an AI agent books appointments over WhatsApp and a CRM keeps each business in sync.</p>
+      <p>
+        <b>300+</b> users served<br />
+        <b>&lt;3s</b> AI agent responses<br />
+        <b>49%</b> lower estimated infrastructure cost
+      </p>
+      <p><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>pg-boss</code> <code>LangGraph</code></p>
+      <p><a href="https://agendoxa.onflowlabs.com"><b>agendoxa.onflowlabs.com →</b></a></p>
+    </td>
   </tr>
-
   <tr>
-    <td width="50%" valign="top" align="center">
-
-<h3 align="center">DevOps & Deployment</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,debian,linux,nginx,git,bash,github&perline=7" />
-</p>
-
-</td>
-<td width="50%" valign="top" align="center">
-
-<h3 align="center">Tools & Workflow</h3>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,vitest,jest,postman,notion,figma&perline=7" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello"/>
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
-
-</p>
-</td>
+    <td width="52%" valign="middle">
+      <a href="https://butaca.lat"><img src="./assets/butaca.png" alt="Butaca — AI movie recommendation platform" width="100%" /></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/nanonoir/butaca">Butaca</a></h3>
+      <p>Movie discovery platform with a custom content-based recommendation engine and a Gemini assistant grounded with RAG on pgvector.</p>
+      <p>
+        <b>1.4M+</b> movies in the catalog<br />
+        <b>89%</b> test coverage<br />
+        <b>3</b>-person team
+      </p>
+      <p><code>Next.js</code> <code>Supabase</code> <code>pgvector</code> <code>Vercel AI SDK</code> <code>Gemini</code></p>
+      <p><a href="https://butaca.lat"><b>butaca.lat →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%" valign="middle">
+      <a href="https://entrenar.shop"><img src="./assets/entrenar.png" alt="EntrenAR — sports nutrition e-commerce" width="100%" /></a>
+    </td>
+    <td width="48%" valign="top">
+      <h3><a href="https://github.com/nanonoir/entrenAR">EntrenAR</a></h3>
+      <p>Production e-commerce for sports nutrition with Google Auth, Mercado Pago checkout and location-based shipping.</p>
+      <p>
+        <b>600+</b> products<br />
+        <b>94%</b> faster initial load
+      </p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Mercado Pago</code></p>
+      <p><a href="https://entrenar.shop"><b>entrenar.shop →</b></a></p>
+    </td>
   </tr>
 </table>
 
-</div>
+## Tools I needed, so I built them
 
----
+| Tool | Problem → fix | Stack |
+| --- | --- | --- |
+| [**bloant**](https://github.com/nanonoir/bloant) | Every coding harness needs its own setup → one portable agent setup for OpenCode, Pi, Antigravity CLI, Claude Code and Codex CLI. Fast by default, complexity on demand. | `Agents` `Multi-harness` |
+| [**pi-subagents-bar**](https://github.com/nanonoir/pi-subagents-bar) | Background subagents run blind → a live sidebar panel with task, model, duration and tokens for every subagent. | `TypeScript` `Pi` |
+| [**pi-profile-cycler**](https://github.com/nanonoir/pi-profile-cycler) | Changing the model behind an orchestrator means editing every subagent → one keystroke switches them all. Published on npm. | `TypeScript` `npm` |
+| [**pi-subscription-panel**](https://github.com/nanonoir/pi-subscription-panel) | Checking Codex or Claude Code limits means leaving the terminal → quota panels with % left and reset countdowns, right inside Pi. | `Node.js` `MIT` |
 
-<h2 align="center">Code in Motion</h2>
+## Hackathons
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/neatech.png" alt="NEA Tech 2026 award ceremony, GALCOA team" width="100%" />
+      <h3>🥉 3rd place · NEA Tech 2026</h3>
+      <p><a href="https://github.com/nanonoir/galcoa"><b>GALCOA+</b></a>: verifiable delivery records for distributors. The customer confirms each delivery and its document fingerprint is registered on Hedera, so it can be proven at any time.</p>
+      <p><code>Blockchain</code> <code>Hedera</code> <code>AI</code> <code>TypeScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/hackiathon.png" alt="hackIAthon by Devlights, team presentation" width="100%" />
+      <h3>🥉 3rd place · hackIAthon by Devlights</h3>
+      <p>AI project built and pitched live by a 5-person team.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>AI</code></p>
+    </td>
+  </tr>
+</table>
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/nanonoir/nanonoir/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/nanonoir/nanonoir/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub contribution snake animation"
-    src="https://raw.githubusercontent.com/nanonoir/nanonoir/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+## Stack
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3D3D3D?style=flat-square&logo=typescript&logoColor=F5F4EF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-3D3D3D?style=flat-square&logo=react&logoColor=F5F4EF" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-3D3D3D?style=flat-square&logo=nextdotjs&logoColor=F5F4EF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-3D3D3D?style=flat-square&logo=nodedotjs&logoColor=F5F4EF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-3D3D3D?style=flat-square&logo=nestjs&logoColor=F5F4EF" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Python-3D3D3D?style=flat-square&logo=python&logoColor=F5F4EF" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-3D3D3D?style=flat-square&logo=fastapi&logoColor=F5F4EF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-3D3D3D?style=flat-square&logo=postgresql&logoColor=F5F4EF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3D3D3D?style=flat-square&logo=supabase&logoColor=F5F4EF" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3D3D3D?style=flat-square&logo=tailwindcss&logoColor=F5F4EF" alt="Tailwind CSS" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-FACC15?style=flat-square&logo=langchain&logoColor=111111" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-FACC15?style=flat-square&logo=langchain&logoColor=111111" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG-FACC15?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/pgvector-FACC15?style=flat-square&logo=postgresql&logoColor=111111" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Vercel_AI_SDK-FACC15?style=flat-square&logo=vercel&logoColor=111111" alt="Vercel AI SDK" />
+  <img src="https://img.shields.io/badge/OpenAI_SDK-FACC15?style=flat-square&logo=openai&logoColor=111111" alt="OpenAI SDK" />
+  <img src="https://img.shields.io/badge/Claude-FACC15?style=flat-square&logo=anthropic&logoColor=111111" alt="Claude" />
+  <img src="https://img.shields.io/badge/Gemini-FACC15?style=flat-square&logo=googlegemini&logoColor=111111" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Groq-FACC15?style=flat-square" alt="Groq" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-3D3D3D?style=flat-square&logo=docker&logoColor=F5F4EF" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-3D3D3D?style=flat-square&logo=amazonwebservices&logoColor=F5F4EF" alt="AWS" />
+  <img src="https://img.shields.io/badge/Nginx-3D3D3D?style=flat-square&logo=nginx&logoColor=F5F4EF" alt="Nginx" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-3D3D3D?style=flat-square&logo=githubactions&logoColor=F5F4EF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Grafana-3D3D3D?style=flat-square&logo=grafana&logoColor=F5F4EF" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Sentry-3D3D3D?style=flat-square&logo=sentry&logoColor=F5F4EF" alt="Sentry" />
+  <img src="https://img.shields.io/badge/Vitest-3D3D3D?style=flat-square&logo=vitest&logoColor=F5F4EF" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-3D3D3D?style=flat-square&logo=playwright&logoColor=F5F4EF" alt="Playwright" />
+  <img src="https://img.shields.io/badge/TDD-3D3D3D?style=flat-square" alt="TDD" />
+</p>
 
----
+## Let's build something useful
 
-<h2 align="center">Resume & Curriculum Vitae</h2>
+Open to **Full Stack and AI Engineering** roles, remote. Have a project or a role in mind? Let's talk.
 
 <p align="center">
-  <a href="https://www.noirnahuel.com/Noir_Nahuel_Nicolas_EN.pdf" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/View%20Resume%20(EN)-0C4A6E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="View Resume EN"/>
-  </a>
-  &nbsp;
-  <a href="https://www.noirnahuel.com/Noir_Nahuel_Nicolas_ES.pdf" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Ver%20Resumen%20(ES)-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Ver Resumen ES"/>
-  </a>
+  <a href="https://api.whatsapp.com/send/?phone=543794657335&text=Hello%2C+Nahuel%2C+I%27m+contacting+you+through+your+GitHub.&type=phone_number&app_absent=0"><img src="https://img.shields.io/badge/Message_me_on_WhatsApp-FACC15?style=for-the-badge" alt="Message me on WhatsApp" /><img src="https://img.shields.io/badge/-FACC15?style=for-the-badge&logo=whatsapp&logoColor=111111" alt="" /></a>
 </p>
