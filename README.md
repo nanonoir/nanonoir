@@ -20,7 +20,7 @@ Saludos, Nahuel 🫡
 
 I build software that runs in production: **architecture, product, AI and deployment**, end to end. For the last **3+ years** I've been shipping web apps, SaaS platforms and AI agents for real businesses.
 
-- **AI agents in production** with LangGraph, RAG and provider-agnostic LLMs: **300+ users**, answers in **under 3 seconds**.
+- **AI agents in production** with LangGraph, RAG and provider-agnostic LLMs, with answers in **under 3 seconds**.
 - **Architecture that scales**: hexagonal, multi-tenant and microservices on Next.js, NestJS and PostgreSQL.
 - **Reliability you can measure**: **99.9% uptime**, real-time alerting with Grafana and Sentry, **90%+ test coverage** on critical modules.
 - **My own agent harness**, [**bloant**](https://github.com/nanonoir/bloant), is how I ship faster without compromising quality.
@@ -36,7 +36,6 @@ I build software that runs in production: **architecture, product, AI and deploy
       <h3><a href="https://github.com/nanonoir/Agendoxa">Agendoxa</a></h3>
       <p>Multi-tenant scheduling platform where an AI agent books appointments over WhatsApp and a CRM keeps each business in sync.</p>
       <p>
-        <b>300+</b> users served<br />
         <b>&lt;3s</b> AI agent responses<br />
         <b>49%</b> lower estimated infrastructure cost
       </p>
